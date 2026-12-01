@@ -1,3 +1,13 @@
+1. Repository Description
+   Bahasa Inggris :
+Modular Discord OwO auto-farm tool built with TypeScript, featuring a real-time Nightmare Red web control panel, WebSocket live logs, anti-ban randomized delays, auto-sleep, and captcha detection. (Educational purposes)
+
+   Bahasa Indonesia:
+Tool automasi Discord OwO Auto Farm modular berbasis TypeScript dengan Control Panel Web bertema Nightmare Red, live log WebSocket, delay acak anti-ban, auto-sleep, dan deteksi captcha. (Untuk tujuan edukasi)
+
+    typescript nodejs express websocket discord owo-bot automation control-panel
+
+
 # 🩸 NIGHTMARE — Discord OwO Auto Farm & Control Panel
 
 Sistem otomatisasi Discord OwO Auto Farm modular berkinerja tinggi yang dibangun sesuai spesifikasi teknis `plan.md` dengan antarmuka **Control Panel Web bertema Nightmare Red**.
